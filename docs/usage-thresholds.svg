@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="122" viewBox="0 0 760 122" role="img" aria-label="Usage meter color thresholds: green under 85%, gold 85-99%, love at 100%">
+  <defs>
+    <style>
+      .mono { font-family: "IBM Plex Mono", "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+      .bold { font-weight: 700; }
+      .sm { font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="122" rx="8" fill="#07040e" stroke="#25202e" stroke-width="1"/>
+
+  <!-- Panel 1: < 85% -->
+  <rect x="14" y="14" width="234" height="94" rx="6" fill="#0f0a17" stroke="#25202e" stroke-width="1"/>
+  <text x="28" y="36" class="mono bold" fill="#8ecfa4">NORMAL (&lt; 85%)</text>
+  <text x="28" y="64" class="mono" fill="#908caa">5H</text>
+  <text x="58" y="64" class="mono" fill="#8ecfa4">▰▰▰▰▰▰</text>
+  <text x="124" y="64" class="mono" fill="#7a7694">▱▱▱▱▱▱</text>
+  <text x="234" y="64" class="mono" fill="#8ecfa4" text-anchor="end">48%</text>
+  <text x="28" y="92" class="mono sm" fill="#908caa">green · #8ecfa4</text>
+
+  <!-- Panel 2: 85-99% -->
+  <rect x="263" y="14" width="234" height="94" rx="6" fill="#0f0a17" stroke="#25202e" stroke-width="1"/>
+  <text x="277" y="36" class="mono bold" fill="#f6c177">WARNING (85–99%)</text>
+  <text x="277" y="64" class="mono" fill="#908caa">5H</text>
+  <text x="307" y="64" class="mono" fill="#f6c177">▰▰▰▰▰▰▰▰▰▰</text>
+  <text x="417" y="64" class="mono" fill="#7a7694">▱▱</text>
+  <text x="483" y="64" class="mono bold" fill="#f6c177" text-anchor="end">85%</text>
+  <text x="277" y="92" class="mono sm" fill="#908caa">gold · #f6c177</text>
+
+  <!-- Panel 3: 100% -->
+  <rect x="512" y="14" width="234" height="94" rx="6" fill="#0f0a17" stroke="#25202e" stroke-width="1"/>
+  <text x="526" y="36" class="mono bold" fill="#eb6f92">LIMIT (100%)</text>
+  <text x="526" y="64" class="mono" fill="#908caa">5H</text>
+  <text x="556" y="64" class="mono" fill="#eb6f92">▰▰▰▰▰▰▰▰▰▰▰▰</text>
+  <text x="732" y="64" class="mono bold" fill="#eb6f92" text-anchor="end">100%</text>
+  <text x="526" y="92" class="mono sm" fill="#908caa">love · #eb6f92</text>
+</svg>

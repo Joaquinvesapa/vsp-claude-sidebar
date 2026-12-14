@@ -1,0 +1,9 @@
+{
+  "name": "vsp-sidebar",
+  "version": "0.1.0",
+  "description": "Informative Rosé Pine Noir sidebar for Claude Code showing usage, git status, and subagents.",
+  "license": "MIT",
+  "author": {
+    "name": "vesapa"
+  }
+}

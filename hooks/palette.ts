@@ -1,0 +1,20 @@
+// Rosé Pine Noir tokens (sourced from noir-design-system assets/tokens.json)
+export const NOIR = {
+  crust: '#020106',
+  base: '#07040e',
+  surface: '#0f0a17',
+  overlay: '#1a1523',
+  border: '#25202e',
+  selection: '#382f48',
+  text: '#e0def4',
+  subtle: '#908caa',
+  muted: '#7a7694',
+  love: '#eb6f92',
+  gold: '#f6c177',
+  rose: '#ea9a97',
+  pine: '#3e8fb0',
+  foam: '#9ccfd8',
+  iris: '#c4a7e7',
+  green: '#8ecfa4',
+  blue: '#8eb1f1',
+} as const

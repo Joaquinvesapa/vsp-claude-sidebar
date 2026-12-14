@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="532" viewBox="0 0 440 532" role="img" aria-label="vsp-sidebar Rosé Pine Noir preview">
+  <defs>
+    <style>
+      .mono { font-family: "IBM Plex Mono", "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+      .bold { font-weight: 700; }
+      .sm { font-size: 12px; }
+    </style>
+  </defs>
+
+  <!-- Outer Pane chrome (Omarchy / dark truecolor frame) -->
+  <rect x="0" y="0" width="440" height="532" rx="10" fill="#120f1a" stroke="#25202e" stroke-width="1"/>
+  <text x="418" y="20" class="mono sm" fill="#7a7694" text-anchor="end">×</text>
+
+  <!-- Inner sidebar base (#07040e) -->
+  <rect x="10" y="28" width="420" height="494" rx="6" fill="#07040e"/>
+
+  <!-- Header -->
+  <text x="24" y="52" class="mono bold" fill="#ea9a97">◆ SIDEBAR</text>
+  <text x="416" y="52" class="mono" fill="#908caa" text-anchor="end">vsp-claude-sidebar</text>
+
+  <!-- USAGE CARD -->
+  <rect x="22" y="68" width="396" height="154" rx="6" fill="#0f0a17" stroke="#25202e" stroke-width="1"/>
+  <text x="36" y="90" class="mono bold" fill="#ea9a97">USAGE</text>
+  <text x="404" y="90" class="mono" fill="#c4a7e7" text-anchor="end">opus-5-5</text>
+
+  <!-- CTX row (38% green) -->
+  <text x="36" y="118" class="mono" fill="#908caa">CTX</text>
+  <text x="78" y="118" class="mono" fill="#8ecfa4">▰▰▰▰▰▰▰▰</text>
+  <text x="166" y="118" class="mono" fill="#7a7694">▱▱▱▱▱▱▱▱▱▱▱▱▱▱</text>
+  <text x="404" y="118" class="mono" fill="#8ecfa4" text-anchor="end">38%</text>
+  <text x="78" y="136" class="mono sm" fill="#908caa">76k / 200k tok</text>
+
+  <!-- 5H row (24% green) -->
+  <text x="36" y="158" class="mono" fill="#908caa">5H</text>
+  <text x="78" y="158" class="mono" fill="#8ecfa4">▰▰▰▰▰</text>
+  <text x="133" y="158" class="mono" fill="#7a7694">▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱</text>
+  <text x="404" y="158" class="mono" fill="#8ecfa4" text-anchor="end">24%</text>
+
+  <!-- 7D row (86% gold warning) -->
+  <text x="36" y="178" class="mono" fill="#908caa">7D</text>
+  <text x="78" y="178" class="mono" fill="#f6c177">▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰</text>
+  <text x="287" y="178" class="mono" fill="#7a7694">▱▱▱</text>
+  <text x="404" y="178" class="mono bold" fill="#f6c177" text-anchor="end">86%</text>
+
+  <!-- COST row -->
+  <text x="36" y="206" class="mono" fill="#908caa">COST</text>
+  <text x="404" y="206" class="mono" fill="#f6c177" text-anchor="end">$0.42</text>
+
+  <!-- GIT CARD -->
+  <rect x="22" y="236" width="396" height="162" rx="6" fill="#0f0a17" stroke="#25202e" stroke-width="1"/>
+  <text x="36" y="258" class="mono bold" fill="#ea9a97">GIT</text>
+  <text x="404" y="258" class="mono" fill="#f6c177" text-anchor="end">4 changed</text>
+
+  <text x="36" y="280" class="mono bold" fill="#e0def4">⎇ main</text>
+  <text x="404" y="280" class="mono" fill="#8eb1f1" text-anchor="end">+2</text>
+
+  <text x="36" y="300" class="mono" fill="#8ecfa4">S:1</text>
+  <text x="72" y="300" class="mono" fill="#f6c177">M:2</text>
+  <text x="108" y="300" class="mono" fill="#9ccfd8">?:1</text>
+
+  <!-- Recent commits -->
+  <text x="36" y="328" class="mono sm" fill="#c4a7e7">a4f91c2</text>
+  <text x="96" y="328" class="mono sm" fill="#e0def4">feat: add usage threshold bars</text>
+  <text x="404" y="328" class="mono sm" fill="#7a7694" text-anchor="end">3m ago</text>
+
+  <text x="36" y="348" class="mono sm" fill="#c4a7e7">7b3e0d1</text>
+  <text x="96" y="348" class="mono sm" fill="#e0def4">fix: stretch sidebar to bodyRows</text>
+  <text x="404" y="348" class="mono sm" fill="#7a7694" text-anchor="end">18m ago</text>
+
+  <text x="36" y="368" class="mono sm" fill="#c4a7e7">1c8a5e0</text>
+  <text x="96" y="368" class="mono sm" fill="#e0def4">feat: track active subagents</text>
+  <text x="404" y="368" class="mono sm" fill="#7a7694" text-anchor="end">1h ago</text>
+
+  <text x="36" y="388" class="mono sm" fill="#c4a7e7">9d2f4a8</text>
+  <text x="96" y="388" class="mono sm" fill="#e0def4">chore: init vsp-sidebar plugin</text>
+  <text x="404" y="388" class="mono sm" fill="#7a7694" text-anchor="end">2h ago</text>
+
+  <!-- SUBAGENTS CARD -->
+  <rect x="22" y="412" width="396" height="94" rx="6" fill="#0f0a17" stroke="#25202e" stroke-width="1"/>
+  <text x="36" y="434" class="mono bold" fill="#ea9a97">SUBAGENTS</text>
+  <text x="404" y="434" class="mono bold" fill="#8ecfa4" text-anchor="end">1 active</text>
+
+  <text x="36" y="460" class="mono" fill="#ea9a97">●</text>
+  <text x="50" y="460" class="mono" fill="#e0def4">Explore: Inspect hook lifecycle</text>
+  <text x="404" y="460" class="mono" fill="#908caa" text-anchor="end">0:14</text>
+
+  <text x="36" y="486" class="mono" fill="#8ecfa4">✓ 2 finished</text>
+  <text x="404" y="486" class="mono sm" fill="#7a7694" text-anchor="end">clears after 30s</text>
+</svg>

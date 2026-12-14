@@ -1,0 +1,4 @@
+.claude-plugin/types/
+.atl/
+node_modules/
+.DS_Store
